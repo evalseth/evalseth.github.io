@@ -41,13 +41,16 @@ author_profile: true
 - Raul Andreas Sanjines (NMBU 2024) "A Parameter Estimation Approach in Simulated Neural Data Using Metamodelling Approaches", main supervisor with Fadi Al Machot
 - Bikesh Shresta (NMBU 2024) "Low-Rank Methods in Julia", with main supervisor Jonas Kusch
 - Navneet Sharma (NMBU 2025) "Large Language Models in Semantic Parsing for Log Analysis and Anomaly Detection", main supervisor with Leon Moonen
-- Erling Tennøy Nordtvedt (2025) "Machine Learning Approach for R-adaptive Mesh Refinement in Finite Element Analysis", main supervisor with Jonas Kusch 
-- Sujan Devkota (2025) "Enhancing Sperm Detection in Microscopic Videos Using Image Super-Resolution: An Experimental Study on Detection Accuracy and Generalization", main supervisor with Vajira Thambawita
-- Nivetha Suntharamoorthy (2025) main supervisor with Helge Spieker
-- Jouval Max Erik Somer (2026) "Towards Fully Data-Driven 10-Day Hourly Reservoir Inflow Forecasts" with main supervisor Kent-Andre Mardal and Fabio Zeiser.
-- Tobias Sørlie (2026) "Utvikling og analyse av energibesparende vannpåføring i industribaking" main supervisor
-- Aksel Aimar Gundersen (2026) "Finite Element Analysis of Composite Laminated Sandwich Structures in Formula Student Chassis Design" main supervisor
-
+- Erling Tennøy Nordtvedt (NMBU 2025) "Machine Learning Approach for R-adaptive Mesh Refinement in Finite Element Analysis", main supervisor with Jonas Kusch 
+- Sujan Devkota (NMBU 2025) "Enhancing Sperm Detection in Microscopic Videos Using Image Super-Resolution: An Experimental Study on Detection Accuracy and Generalization", main supervisor with Vajira Thambawita
+- Nivetha Suntharamoorthy (NMBU 2025) main supervisor with Helge Spieker
+- Jouval Max Erik Somer (UiO 2026) "Towards Fully Data-Driven 10-Day Hourly Reservoir Inflow Forecasts" with main supervisor Kent-Andre Mardal and Fabio Zeiser.
+- Tobias Sørlie (NMBU 2026) "Utvikling og analyse av energibesparende vannpåføring i industribaking" main supervisor
+- Aksel Aimar Gundersen (NMBU 2026) "Finite Element Analysis of Composite Laminated Sandwich Structures in Formula Student Chassis Design" main supervisor
+- Fredrik Gard Haugen (NMBU 2027) with Mathijs Janssen and Jørgen Dokken
+- Ragnhild Flenvold (NMBU 2027) with Kent-Andre Mardal and Kaja Nordengen
+- Norah Walter Lidland (NMBU 2027) with Odd Ivar Lekang
+- Mathias Emil Jensrud (NMBU 2027) with Mathias Ravn Munkvold 
 
 
 
